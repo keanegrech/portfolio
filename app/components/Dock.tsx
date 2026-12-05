@@ -48,7 +48,7 @@ export default function Dock() {
 
   return (
     <div className="md:p-[12px] bg-transparent md:bg-[#f8f8f8]/70 md:dark:bg-[#212121]/50 md:backdrop-blur-xl sm:drop-shadow-xl md:border dark:border-[#ffffff1a] border-[#fefdfe] rounded-[24px]">
-      <div className="flex gap-4 transition-all flex-col bg-transparent md:flex-row sm:animate-fadeIn">
+      <div className="flex gap-4 transition-all flex-col bg-transparent md:flex-row sm:animate-fade-in">
         {navigation.map((item, index) => (
           <Link
             key={index}
