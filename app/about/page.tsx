@@ -11,8 +11,8 @@ import { GrMysql } from "react-icons/gr";
 import {
   SiTailwindcss,
   SiJavascript,
-  SiVisualstudiocode,
 } from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 
 const skills = [
   {
@@ -49,7 +49,7 @@ const skills = [
   },
   {
     title: "VS Code",
-    icon: SiVisualstudiocode,
+    icon: VscVscode,
   },
 ];
 
@@ -70,7 +70,7 @@ export default function About() {
         </div>
 
         <div className="grid min-h-screen place-items-center px-3 animate-fade-in-down dark:text-white text-black ">
-          <div className="flex flex-col gap-5 md:mt-0 mt-[100px] md:mb-0 mb-10 w-full max-w-screen-lg mx-auto">
+          <div className="flex flex-col gap-5 md:mt-0 mt-[100px] md:mb-0 mb-10 w-full max-w-5xl mx-auto">
             <div className="flex md:flex-row flex-col gap-5">
               <div className=" p-[24px] bg-[#f3f3f3] drop-shadow-lg transition-all dark:bg-[#191919] border dark:border-[#ffffff1a] border-[#fefdfe] rounded-[39px] transition-height duration-500 ease-in-out w-full max-w-md mx-auto">
                 <div className="flex justify-between flex-col h-full gap-5">
@@ -78,7 +78,7 @@ export default function About() {
                     <div className="font-bold text-xl">Info</div>
                     <div className="flex flex-col gap-5">
                       <div className="flex gap-3">
-                        <div className="w-[100px] h-[100px] bg-gradient-to-b from-sky-400 to-sky-200 rounded-[15px]" />
+                        <div className="w-[100px] h-[100px] bg-linear-to-b from-sky-400 to-sky-200 rounded-[15px]" />
                         <div className="flex flex-col justify-between self-center h-full">
                           <div className="font-bold text-xl">
                             Hey - I&apos;m Keane
